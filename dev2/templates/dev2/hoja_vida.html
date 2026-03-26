@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida - Dev2</title>
+    <link rel="stylesheet" href="{% static 'dev2/style.css' %}">
+</head>
+<body>
+    <div class="tarjeta">
+        <section class="perfil">
+            <h1>David</h1>
+            <p class="cargo">Desarrollador Backend en formación</p>
+            <p><a href="mailto:david@email.com">david@email.com</a></p>
+            <p>Colombia</p>
+        </section>
+
+        <section class="seccion">
+            <h2>Perfil Profesional</h2>
+            <p>
+                Estudiante de ingeniería con enfoque en desarrollo backend, creación de APIs y
+                buenas prácticas de versionamiento con Git y GitHub.
+            </p>
+            <p>
+                Me interesa construir soluciones web mantenibles con Django y fortalecer mis
+                habilidades en arquitectura de software.
+            </p>
+        </section>
+
+        <section class="seccion">
+            <h2>Formación Académica</h2>
+            <h3>Ingeniería de Software</h3>
+            <p>Universidad Cooperativa de Colombia - En curso</p>
+        </section>
+
+        <section class="seccion">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>Python y Django</li>
+                <li>HTML y CSS</li>
+                <li>Git y GitHub</li>
+                <li>SQL básico</li>
+            </ul>
+        </section>
+
+        <section class="seccion">
+            <h2>Repositorio</h2>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com/tu-usuario</a>
+        </section>
+    </div>
+</body>
+</html>

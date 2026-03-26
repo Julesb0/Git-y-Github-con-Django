@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #eef2f7;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    max-width: 720px;
+    width: 100%;
+    padding: 40px;
+}
+
+.perfil {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.perfil h1 {
+    font-size: 2rem;
+    color: #243447;
+}
+
+.cargo {
+    color: #2d89ef;
+    font-size: 1.1rem;
+    margin: 8px 0;
+}
+
+.seccion {
+    margin-bottom: 25px;
+    padding: 15px;
+    border-left: 4px solid #2d89ef;
+    border-radius: 4px;
+    background: #f8fbff;
+}
+
+.seccion h2 {
+    color: #243447;
+    margin-bottom: 10px;
+}
+
+.seccion h3 {
+    color: #1f2937;
+    margin-bottom: 6px;
+}
+
+.seccion ul {
+    padding-left: 18px;
+}
+
+.seccion li {
+    margin-bottom: 6px;
+}
+
+.seccion a {
+    color: #2d89ef;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .tarjeta {
+        padding: 22px;
+    }
+
+    .perfil h1 {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,15 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+body { background-color: #f0f2f5; display: flex; justify-content: center; padding: 40px 20px; }
+
+.tarjeta { background: white; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.12); max-width: 700px; width: 100%; padding: 40px; }
+
+.perfil { text-align: center; padding-bottom: 20px; border-bottom: 2px solid #e0e0e0; margin-bottom: 20px; }
+.perfil h1 { font-size: 2rem; color: #2c3e50; }
+.cargo { color: #3498db; font-size: 1.1rem; margin: 8px 0; }
+
+.seccion { margin-bottom: 25px; padding: 15px; border-left: 4px solid #3498db; border-radius: 4px; background: #f7fbff; }
+.seccion h2 { color: #2c3e50; margin-bottom: 10px; }
+.seccion a { color: #3498db; text-decoration: none; }
+
+@media (max-width: 600px) { .tarjeta { padding: 20px; } .perfil h1 { font-size: 1.5rem; } }
