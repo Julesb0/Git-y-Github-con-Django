@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida | David</title>
+    <style>
+        :root {
+            --fondo: #f5f7fb;
+            --principal: #1f3c88;
+            --texto: #1f2937;
+            --subtexto: #4b5563;
+            --blanco: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: var(--fondo);
+            color: var(--texto);
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        .contenedor {
+            max-width: 980px;
+            margin: 0 auto;
+            background: var(--blanco);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        }
+
+        .encabezado {
+            background: var(--principal);
+            color: var(--blanco);
+            padding: 2rem;
+        }
+
+        .encabezado h1 {
+            font-size: 2rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .encabezado p {
+            opacity: 0.95;
+        }
+
+        .contenido {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 0;
+        }
+
+        .sidebar {
+            background: #eef2ff;
+            padding: 1.5rem;
+        }
+
+        .main {
+            padding: 1.5rem 2rem;
+        }
+
+        h2 {
+            color: var(--principal);
+            margin-bottom: 0.6rem;
+            font-size: 1.1rem;
+            border-bottom: 2px solid #dbe3ff;
+            padding-bottom: 0.25rem;
+        }
+
+        section {
+            margin-bottom: 1.25rem;
+        }
+
+        ul {
+            padding-left: 1.1rem;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+            color: var(--subtexto);
+        }
+
+        .dato {
+            margin-bottom: 0.5rem;
+            color: var(--subtexto);
+        }
+
+        .item {
+            margin-bottom: 0.9rem;
+        }
+
+        .item h3 {
+            font-size: 1rem;
+            color: var(--texto);
+        }
+
+        .item span {
+            display: block;
+            color: var(--subtexto);
+            font-size: 0.92rem;
+        }
+
+        @media (max-width: 760px) {
+            .contenido {
+                grid-template-columns: 1fr;
+            }
+
+            .main {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <header class="encabezado">
+            <h1>David [Tu Apellido]</h1>
+            <p>Desarrollador en formación | Estudiante de Ingeniería</p>
+        </header>
+
+        <div class="contenido">
+            <aside class="sidebar">
+                <section>
+                    <h2>Contacto</h2>
+                    <p class="dato">📧 david@email.com</p>
+                    <p class="dato">📱 +57 300 000 0000</p>
+                    <p class="dato">📍 [Ciudad], Colombia</p>
+                    <p class="dato">🔗 github.com/tuusuario</p>
+                </section>
+
+                <section>
+                    <h2>Habilidades</h2>
+                    <ul>
+                        <li>Python y Django</li>
+                        <li>HTML, CSS y JavaScript básico</li>
+                        <li>Git y GitHub</li>
+                        <li>SQL (SQLite/MySQL)</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Idiomas</h2>
+                    <ul>
+                        <li>Español (Nativo)</li>
+                        <li>Inglés (Intermedio)</li>
+                    </ul>
+                </section>
+            </aside>
+
+            <main class="main">
+                <section>
+                    <h2>Perfil Profesional</h2>
+                    <p class="dato">
+                        Estudiante con interés en el desarrollo web y construcción de soluciones
+                        backend. Me enfoco en aprender buenas prácticas, trabajo colaborativo
+                        y mejora continua en proyectos académicos.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Experiencia / Proyectos</h2>
+                    <div class="item">
+                        <h3>Portafolio Personal en Django</h3>
+                        <span>Proyecto académico | 2026</span>
+                        <ul>
+                            <li>Creación de vistas y rutas en Django.</li>
+                            <li>Maquetación de interfaz para mostrar información profesional.</li>
+                            <li>Control de versiones con Git y trabajo en ramas.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Formación Académica</h2>
+                    <div class="item">
+                        <h3>Ingeniería [Nombre de tu carrera]</h3>
+                        <span>[Universidad] | En curso</span>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Referencias</h2>
+                    <p class="dato">Disponibles a solicitud.</p>
+                </section>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

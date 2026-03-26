@@ -16,7 +16,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from .views import hoja_vida
 
 urlpatterns = [
+    path('', hoja_vida, name='hoja_vida'),
     path('admin/', admin.site.urls),
 ]
